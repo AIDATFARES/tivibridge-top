@@ -1,0 +1,62 @@
+/* Tivibridge design tokens: deep olive-black canvas, solid azure primary, butter-yellow accent, 6-8px corners, no gradients or glows */
+:root {
+  --bg: #12140d;
+  --bg-2: #181b11;
+  --bg-3: #20241a;
+  --panel: #1b1f14;
+  --panel-2: #171a10;
+  --field: #14170f;
+  --surface: #1b1f14;
+  --surface-2: #252a1b;
+  --border: #2f3524;
+  --border-strong: #474f39;
+
+  --text: #eef0e6;
+  --text-2: #d3d8c6;
+  --muted: #a9b09a;
+  --link: #7cc0ff;
+
+  --c1: #4aa8ff;
+  --c1-deep: #7cc0ff;
+  --c2: #f2d05c;
+  --c2-ink: #f2d05c;
+  --c3: #7cc0ff;
+  --c3-soft: rgba(74, 168, 255, 0.14);
+  --on-c1: #06121f;
+  --ink: #eef0e6;
+  --night: #0b0d07;
+  --wa: #25d366;
+  --wa-hover: #3ee07c;
+  --wa-ink: #8ff0b6;
+  --danger: #ff9b92;
+  --warn: #f2d05c;
+
+  --grad: #4aa8ff;
+  --grad-warm: #f2d05c;
+  --grad-text: #4aa8ff;
+  --grad-aurora: #181b11;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.35);
+  --glow: none;
+  --lift: 0 2px 6px rgba(0, 0, 0, 0.4);
+
+  --font-body: var(--font-body-face), system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: var(--font-head), var(--font-body);
+
+  --r-xs: 3px;
+  --r-sm: 4px;
+  --r: 6px;
+  --r-lg: 8px;
+  --r-pill: 999px;
+
+  --container: 1180px;
+  --gutter: 20px;
+  --header-h: 72px;
+
+  --ease: ease;
+  --ease-out: ease;
+  --dur: 0.3s;
+  --dur-fast: 0.15s;
+
+  color-scheme: dark;
+}

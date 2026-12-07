@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="64" viewBox="0 0 250 64"><g><rect width="64" height="64" rx="14" fill="#4aa8ff"/>
+  <path d="M12 46C12 22 52 22 52 46" fill="none" stroke="#06121f" stroke-width="5" stroke-linecap="round"/>
+  <rect x="8" y="46" width="48" height="6" rx="3" fill="#06121f"/>
+  <path d="M28 31v13l11-6.5z" fill="#f2d05c"/></g>
+  <text x="76" y="43" font-family="Segoe UI, Arial, sans-serif" font-size="31" font-weight="700" fill="#eef0e6">Tivibridge</text></svg>

@@ -1,0 +1,118 @@
+/**
+ * Supported devices.
+ * Tivibridge streams inside player apps: a device counts as supported when a
+ * compatible player exists for it. `supported: false` hides it everywhere.
+ */
+export const devices = [
+  {
+    slug: 'firestick',
+    name: 'Amazon Fire TV & Firestick',
+    short: 'Firestick',
+    seoName: 'Firestick & Fire TV',
+    group: 'tv',
+    icon: 'stick',
+    store: 'Amazon Appstore',
+    summary: 'Plug the stick into an HDMI port, download a player from the Amazon Appstore and type in your [Xtream or M3U login](/support/getting-started/#login-types). A cheap way to bring an older TV up to date.',
+    supported: true,
+  },
+  {
+    slug: 'android-tv',
+    name: 'Android TV & Google TV',
+    short: 'Android TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Google Play Store',
+    summary: 'Sets from Sony, TCL, Hisense and Philips, plus Chromecast with Google TV and NVIDIA Shield, get their players from Google Play, the same store as on an [Android phone](/installation/android/).',
+    supported: true,
+  },
+  {
+    slug: 'samsung-tv',
+    name: 'Samsung Smart TV',
+    short: 'Samsung TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'Samsung Apps (Smart Hub)',
+    summary: 'Recent Tizen models need no extra box. Choose a player in Samsung Apps and log in. [LG televisions](/installation/lg-tv/) follow almost the same steps.',
+    supported: true,
+  },
+  {
+    slug: 'lg-tv',
+    name: 'LG Smart TV',
+    short: 'LG TV',
+    group: 'tv',
+    icon: 'tv',
+    store: 'LG Content Store',
+    summary: 'A webOS set downloads its player from the LG Content Store and runs Tivibridge on its own, a lot like a [Samsung TV](/installation/samsung-tv/).',
+    supported: true,
+  },
+  {
+    slug: 'apple-tv',
+    name: 'Apple TV',
+    short: 'Apple TV',
+    group: 'tv',
+    icon: 'box',
+    store: 'App Store',
+    summary: 'A tvOS player plus the Siri Remote gives a neat living-room setup, and many of the same apps also run on [iPhone and iPad](/installation/iphone/).',
+    supported: true,
+  },
+  {
+    slug: 'mag',
+    name: 'MAG set-top boxes',
+    short: 'MAG box',
+    seoName: 'MAG Box',
+    group: 'tv',
+    icon: 'box',
+    store: null,
+    summary: 'No app to install. Send us the MAC address on the label under the box, then enter the portal address in its settings. The [login types answer](/support/getting-started/#login-types) explains portals.',
+    supported: true,
+  },
+  {
+    slug: 'iphone',
+    name: 'iPhone & iPad',
+    short: 'iPhone & iPad',
+    group: 'mobile',
+    icon: 'phone',
+    store: 'App Store',
+    summary: 'Carry live TV in your pocket on iOS and iPadOS, then send it to a larger screen through [Apple TV](/installation/apple-tv/) or AirPlay when you are home.',
+    supported: true,
+  },
+  {
+    slug: 'android',
+    name: 'Android phones & tablets',
+    short: 'Android mobile',
+    seoName: 'Android Phone & Tablet',
+    group: 'mobile',
+    icon: 'tablet',
+    store: 'Google Play Store',
+    summary: 'Galaxy, Pixel, Xiaomi and other Android devices use the same players as [Android TV](/installation/android-tv/), so one login can serve both.',
+    supported: true,
+  },
+  {
+    slug: 'windows',
+    name: 'Windows PC',
+    short: 'Windows',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Microsoft Store',
+    summary: 'Watch at your desk with a Microsoft Store player, or open your [M3U playlist](/support/getting-started/#login-types) in a desktop player such as VLC.',
+    supported: true,
+  },
+  {
+    slug: 'mac',
+    name: 'Mac',
+    short: 'Mac',
+    group: 'computer',
+    icon: 'laptop',
+    store: 'Mac App Store',
+    summary: 'On a MacBook or iMac, pick a native player from the Mac App Store or install VLC, just as you would on [Windows](/installation/windows/).',
+    supported: true,
+  },
+];
+
+export const deviceGroups = [
+  { id: 'tv', label: 'TVs, sticks and boxes' },
+  { id: 'mobile', label: 'Phones and tablets' },
+  { id: 'computer', label: 'Computers' },
+];
+
+export const supportedDevices = () => devices.filter((d) => d.supported);
